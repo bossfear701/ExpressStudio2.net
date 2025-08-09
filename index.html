@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Express Studios 2.0 — game dev, creative content, and immersive experiences." />
+  <title>Express Studio2.net — Express Studios 2.0</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="images/logo.svg" alt="Express Studio2 logo" class="logo">
+        <div class="brand-text">
+          <h1>Express Studio2</h1>
+          <p class="tag">Creativity • Games • Content</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#work">Work</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="cta" onclick="location.href='#contact'">Get Started</button>
+    </div>
+  </header>
+
+  <section class="hero" id="home" aria-label="Hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h2>Express Studio2 — Where imagination sails</h2>
+        <p class="lead">We build memorable games, cinematic AI-driven visuals, and immersive Minecraft & Roblox worlds. Fast. Polished. Viral-ready.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" href="#services">Our Services</a>
+          <a class="btn btn-ghost" href="#work">See Portfolio</a>
+        </div>
+        <ul class="features">
+          <li>Robust Game Dev (Roblox • Unity • Unreal)</li>
+          <li>AI-powered thumbnails & videos</li>
+          <li>Custom Minecraft servers & economies</li>
+        </ul>
+      </div>
+      <div class="hero-art">
+        <img src="images/hero.svg" alt="Express Studio2 creative art">
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section services">
+    <div class="container">
+      <h3 class="section-title">What we do</h3>
+      <div class="grid">
+        <article class="card">
+          <h4>Game Development</h4>
+          <p>From concept to launch: Roblox systems, Unity survival/horror prototypes, and multiplayer-ready logic.</p>
+        </article>
+        <article class="card">
+          <h4>Creative Content</h4>
+          <p>AI-assisted thumbnails, long-form viral videos for YouTube, and visual branding that clicks with audiences.</p>
+        </article>
+        <article class="card">
+          <h4>Servers & Worlds</h4>
+          <p>Realistic Minecraft worlds (Earth Craft SMP 2.0), custom jobs, transport networks, and mod support.</p>
+        </article>
+        <article class="card">
+          <h4>Consult & Growth</h4>
+          <p>Channel strategy, thumbnails that convert, and technical builds to scale your creative projects.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="section work">
+    <div class="container">
+      <h3 class="section-title">Featured projects</h3>
+      <div class="grid projects">
+        <div class="project-card">
+          <div class="project-thumb">RS</div>
+          <h4>Sail-like Multiplayer</h4>
+          <p>Recreating open-sea exploration and trading systems — built for immersion and replay.</p>
+        </div>
+        <div class="project-card">
+          <div class="project-thumb">FS</div>
+          <h4>Forgotten Shores</h4>
+          <p>Psychological survival-horror prototype with procedural terrain and unsettling sound design.</p>
+        </div>
+        <div class="project-card">
+          <div class="project-thumb">EC</div>
+          <h4>Earth Craft SMP 2.0</h4>
+          <p>8192×8192 realistic map, custom NPC jobs and economy systems for an MMO-lite Minecraft experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="container">
+      <h3 class="section-title">About Express Studio2</h3>
+      <div class="about-grid">
+        <div>
+          <p>We’re a small, hungry studio that loves games, storytelling, and tech. Founder-led by creators experienced in Roblox, Unity, and community-driven worlds. We value clarity, polish, and viral potential.</p>
+          <ul>
+            <li>Brand: Express Studios 2.0</li>
+            <li>Favorite color: Red (brand accent)</li>
+            <li>YouTube: ExpressStudioRoblox</li>
+            <li>Christian-centered values in select projects</li>
+          </ul>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <span class="num">1+</span>
+            <span class="label">Flagship Games</span>
+          </div>
+          <div class="stat">
+            <span class="num">8192×8192</span>
+            <span class="label">Map Scale</span>
+          </div>
+          <div class="stat">
+            <span class="num">Express</span>
+            <span class="label">Brand Speed</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h3 class="section-title">Let's build something</h3>
+      <div class="contact-grid">
+        <form class="contact-form" onsubmit="submitForm(event)">
+          <label>Name<input type="text" name="name" required></label>
+          <label>Email<input type="email" name="email" required></label>
+          <label>Message<textarea name="message" rows="4" required></textarea></label>
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <button class="btn btn-ghost" type="button" onclick="location.href='mailto:expressstudios2.0@gmail.com'">Email Us</button>
+          </div>
+          <p class="hint">Or DM us on Discord: Express Studios</p>
+        </form>
+
+        <div class="contact-info">
+          <h4>Contact</h4>
+          <p>Email: <a href="mailto:expressstudios2.0@gmail.com">expressstudios2.0@gmail.com</a></p>
+          <p>YouTube: <a href="https://www.youtube.com/channel/UCDK8attdMOnu830zZo0Cj_w" target="_blank">ExpressStudioRoblox</a></p>
+          <p>Server: Earth Craft SMP 2.0</p>
+          <div class="socials">
+            <a href="#" aria-label="YouTube">YT</a>
+            <a href="#" aria-label="Discord">DC</a>
+            <a href="#" aria-label="Twitter">TW</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Express Studio2 — Built with ❤️ for creators.</p>
+      <p><small>Designed to be modern, mobile-first, and ready for GitHub Pages deployment.</small></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
